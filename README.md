@@ -2,7 +2,7 @@
 
 Landing de una sola página para una cafetería de barrio ficticia. Es un **encargo de práctica**: no hay cliente real ni datos de cliente, y todo el contenido (nombre, dirección, teléfono, precios y opiniones) es inventado.
 
-**Previsualización:** _pendiente de publicar_
+**Previsualización:** https://jorgebm.github.io/kodarvia-landing/
 
 ## Cómo arrancar el proyecto
 
